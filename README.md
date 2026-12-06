@@ -1,1 +1,1 @@
-# Python-
+# Python- On section A1 and A2 is (Python Basic logic and Conditional Statement), section B1 and B2 is (Python Loops and Problem Solving), section C1 is ( Function and Data Structures), section D1 and D2 is ( Python Object Oriented Programming ), section E1 is ( Integrated Problem Solving )
